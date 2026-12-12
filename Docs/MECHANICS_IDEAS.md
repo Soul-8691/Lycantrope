@@ -61,6 +61,28 @@ A **Rite** is a condition printed on a Rank IV or V card. You must meet it, as w
 - *Rite: you control a Relic.*
 - *Rite: 4 or more cards in your Barrow.*
 
+### Offerings
+
+Some creatures are played by sending one or more of your creatures in play to the Barrow. This is printed on the card as an **Offering** clause.
+
+**Kinds of Offering**
+
+- **Kin Offering** (most common): the creatures sent must match a Kin. Example: *Offering: 1 Undead.*
+- **Named Offering:** a specific creature must be sent. Example: *Offering: Miller's Son.*
+- **Open Offering** (rare): any creature can be sent. Example: *Offering: any 2 creatures.*
+
+**Rules**
+
+- **Placement:** the new creature takes the slot of the creature that was offered. If more than one creature was offered, you choose which of their slots it takes.
+- **Arms:** Arms on an offered creature move to the new creature, as long as it meets their Kin requirements. Otherwise they go to the Barrow.
+- **Damage:** damage doesn't carry over. The new creature enters at full Vigor.
+- **Cost:** an Offering card can also have a Blood cost, usually lower than normal for its Rank. As a balancing guide, each offered creature is worth about 2 Blood.
+- **Kinship discount:** this is checked after the Offering is paid, so the offered creature doesn't count toward the discount.
+- **Creature limit:** playing a creature with an Offering counts as your one creature play for the turn.
+- **Not destroyed:** an offered creature isn't destroyed, so effects that happen "when destroyed" don't trigger. **Rise** is the exception: a creature with Rise comes back after being offered too.
+- **No Blood:** offering a creature never gives Blood.
+- **Rites:** a Rank IV or V card can have both a Rite and an Offering. Then you must meet both.
+
 ---
 
 ## 4. Creature stats
@@ -216,7 +238,7 @@ There is also **1 shared Ground slot** in the center.
 | **Bane (Kin)** | +2 Malice against creatures of that Kin |
 | **Siphon** | Gain 1 Blood the first time it deals damage each turn |
 | **Blight** | The target takes 1 damage at each Dusk until it is healed (decay, not bleeding) |
-| **Rise** | Returns once from the Barrow, one Rank lower |
+| **Rise** | After it's destroyed **or offered**, it returns once from the Barrow at your next Dawn, one Rank lower, in an empty slot of your choice |
 | **Fear** | The target can't attack on its next turn |
 
 ---
